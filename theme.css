@@ -1,0 +1,8 @@
+:root { --ifm-color-primary: #086858; --ifm-heading-letter-spacing: -.025em; --ifm-line-height-base: 1.72; }
+[data-theme='dark'] { --ifm-color-primary: #78e4c3; }
+.markdown h1 { font-size: clamp(2rem, 4vw, 3.3rem); letter-spacing: -.045em; }
+.markdown h2 { font-size: 1.55rem; }
+.markdown a { text-decoration: underline; text-underline-offset: .18em; }
+.navbar__title { letter-spacing: .07em; }
+.markdown > p:first-of-type { font-size: 1.18rem; }
+.theme-doc-sidebar-container { background: var(--ifm-background-surface-color); }
